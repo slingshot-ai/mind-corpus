@@ -1,4 +1,4 @@
-# Joel Haskins
+# Joel
 
 Joel is an invented person. His profile, his history in [`../clients/joel.json`](../clients/joel.json) and everyone in it were written from scratch for this repository. The pipeline does not read this file.
 
