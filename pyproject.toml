@@ -1,0 +1,25 @@
+[project]
+name = "mind-corpus"
+version = "0.1.0"
+description = "MIND: building mental state inference items from longitudinal dialogues"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+dependencies = [
+    "claude-agent-sdk>=0.2.158",
+    "python-dotenv",
+]
+
+[build-system]
+requires = ["setuptools>=77.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["mind*"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
+ignore = ["E501"]
